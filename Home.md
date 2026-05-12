@@ -2,7 +2,7 @@ Welcome to the mydashboard wiki!
 
 ## Français
 
-[Documentation (FR)](https://raw.githubusercontent.com/InfotelGLPI/mydashboard/master/public/docs/guide_utilisateur_mydashboard_fr.md)
+[Documentation (FR)](https://github.com/InfotelGLPI/mydashboard/blob/master/public/docs/guide_utilisateur_mydashboard_fr.md)
 
 L'article du blog Infotel : http://blogglpi.infotel.com/une-creation-infotel-le-plugin-my-dashboard/
 
@@ -16,7 +16,7 @@ L'article du blog Infotel : http://blogglpi.infotel.com/une-creation-infotel-le-
 
 ## English
 
-[Documentation (EN)](https://raw.githubusercontent.com/InfotelGLPI/mydashboard/master/public/docs/guide_utilisateur_mydashboard_en.md)
+[Documentation (EN)](https://github.com/InfotelGLPI/mydashboard/blob/master/public/docs/guide_utilisateur_mydashboard_en.md)
 
 Infotel blog article: http://blogglpi.infotel.com/une-creation-infotel-le-plugin-my-dashboard/
 
