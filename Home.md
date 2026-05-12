@@ -2,6 +2,8 @@ Welcome to the mydashboard wiki!
 
 ## Français
 
+[Documentation (FR)](public/docs/guide_utilisateur_mydashboard_fr.md)
+
 L'article du blog Infotel : http://blogglpi.infotel.com/une-creation-infotel-le-plugin-my-dashboard/
 
 * Concernant le widget alertes : 
@@ -13,6 +15,8 @@ L'article du blog Infotel : http://blogglpi.infotel.com/une-creation-infotel-le-
   * Une alerte peut être publique et dans ce cas, est visible sur la page d’authentification de GLPI.
 
 ## English
+
+[Documentation (EN)](public/docs/guide_utilisateur_mydashboard_en.md)
 
 Infotel blog article: http://blogglpi.infotel.com/une-creation-infotel-le-plugin-my-dashboard/
 
